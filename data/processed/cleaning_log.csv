@@ -1,0 +1,24 @@
+step,what,count
+0,raw rows,391896.0
+1,distinct meter_ids in raw data,54.0
+1,"distinct (site, metric) series after mapping",45.0
+1,rows whose meter_id does not match the register,0.0
+2,rows converted to the standard unit (e.g. litres -> kL),4257.0
+3,duplicate hour rows removed (kept the new meter),96.0
+4,negative readings set to missing,40.0
+4,zero readings set to missing,120.0
+4,empty readings already missing,744.0
+4,hours missing on the full grid (absent rows + empty + removed),2224.0
+5,spikes set to missing,115.0
+6,hours filled by interpolation (gaps <= 3 h),431.0
+7,"weekly values scaled up (week partly missing, coverage 70-99%)",9.0
+7,weekly values missing (coverage < 70%) -> to be imputed,13.0
+8,prior-year weekly values missing (to be imputed),10.0
+7,weeks imputed with the median of the 8 nearest valid weeks,23.0
+7,weeks imputed with straight-line fallback,0.0
+9,segments in final table (site x metric),60.0
+9,weeks per segment,104.0
+9,weekly values that are imputed,44.0
+10,invoice check: median |difference| in % for diesel_l,1.12
+10,invoice check: median |difference| in % for energy_kwh,1.1
+10,invoice check: median |difference| in % for water_kl,1.02

@@ -1,0 +1,15 @@
+metric,year,imputed,mean_abs_%_error
+diesel_l,current year,False,0.46
+diesel_l,current year,True,20.01
+diesel_l,prior year,False,1.59
+diesel_l,prior year,True,21.25
+emissions_kg,current year,False,0.02
+emissions_kg,current year,True,0.36
+emissions_kg,prior year,False,1.59
+emissions_kg,prior year,True,3.47
+energy_kwh,current year,False,0.01
+energy_kwh,prior year,False,1.64
+energy_kwh,prior year,True,4.89
+water_kl,current year,False,0.02
+water_kl,prior year,False,1.57
+water_kl,prior year,True,8.62

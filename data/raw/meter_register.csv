@@ -1,0 +1,55 @@
+site_id,metric,meter_id,installed_on,removed_on,replaces_meter_id
+S01,energy_kwh,S01-EM-001,before 2025-03-31,,
+S01,water_kl,S01-WM-001,before 2025-03-31,,
+S01,diesel_l,S01-FM-001,before 2025-03-31,,
+S02,energy_kwh,S02-EM-001,before 2025-03-31,2025-08-14,
+S02,energy_kwh,S02-EM-002,2025-08-14,,S02-EM-001
+S02,water_kl,S02-WM-001,before 2025-03-31,,
+S02,diesel_l,S02-FM-001,before 2025-03-31,,
+S03,energy_kwh,S03-EM-001,before 2025-03-31,,
+S03,water_kl,S03-WM-001,before 2025-03-31,2025-07-02,
+S03,water_kl,SMX-4471,2025-07-02,,S03-WM-001
+S03,diesel_l,S03-FM-001,before 2025-03-31,,
+S04,energy_kwh,S04-EM-001,before 2025-03-31,,
+S04,water_kl,S04-WM-001,before 2025-03-31,,
+S04,diesel_l,S04-FM-001,before 2025-03-31,,
+S05,energy_kwh,S05-EM-001,before 2025-03-31,,
+S05,water_kl,S05-WM-001,before 2025-03-31,,
+S05,diesel_l,S05-FM-001,before 2025-03-31,,
+S06,energy_kwh,S06-EM-001,before 2025-03-31,2026-01-09,
+S06,energy_kwh,S06-EM-002,2026-01-09,,S06-EM-001
+S06,water_kl,S06-WM-001,before 2025-03-31,,
+S06,diesel_l,S06-FM-001,before 2025-03-31,,
+S07,energy_kwh,S07-EM-001,before 2025-03-31,2025-11-12,
+S07,energy_kwh,SMX-5188,2025-11-12,,S07-EM-001
+S07,water_kl,S07-WM-001,before 2025-03-31,,
+S07,diesel_l,S07-FM-001,before 2025-03-31,,
+S08,energy_kwh,S08-EM-001,before 2025-03-31,,
+S08,water_kl,S08-WM-001,before 2025-03-31,,
+S08,diesel_l,S08-FM-001,before 2025-03-31,,
+S09,energy_kwh,S09-EM-001,before 2025-03-31,,
+S09,water_kl,S09-WM-001,before 2025-03-31,2025-10-03,
+S09,water_kl,s09_wm_new,2025-10-03,,S09-WM-001
+S09,diesel_l,S09-FM-001,before 2025-03-31,,
+S10,energy_kwh,S10-EM-001,before 2025-03-31,,
+S10,water_kl,S10-WM-001,before 2025-03-31,,
+S10,diesel_l,S10-FM-001,before 2025-03-31,,
+S11,energy_kwh,S11-EM-001,before 2025-03-31,2025-06-20,
+S11,energy_kwh,SMX-5120,2025-06-20,,S11-EM-001
+S11,water_kl,S11-WM-001,before 2025-03-31,,
+S11,diesel_l,S11-FM-001,before 2025-03-31,,
+S12,energy_kwh,S12-EM-001,before 2025-03-31,,
+S12,water_kl,S12-WM-001,before 2025-03-31,2026-02-10,
+S12,water_kl,SMX-6003,2026-02-10,,S12-WM-001
+S12,diesel_l,S12-FM-001,before 2025-03-31,,
+S13,energy_kwh,S13-EM-001,before 2025-03-31,,
+S13,water_kl,S13-WM-001,before 2025-03-31,,
+S13,diesel_l,S13-FM-001,before 2025-03-31,2025-12-01,
+S13,diesel_l,S13-FM-002,2025-12-01,,S13-FM-001
+S14,energy_kwh,S14-EM-001,before 2025-03-31,,
+S14,water_kl,S14-WM-001,before 2025-03-31,,
+S14,diesel_l,S14-FM-001,before 2025-03-31,,
+S15,energy_kwh,S15-EM-001,before 2025-03-31,2025-09-15,
+S15,energy_kwh,S15-EM-002,2025-09-15,,S15-EM-001
+S15,water_kl,S15-WM-001,before 2025-03-31,,
+S15,diesel_l,S15-FM-001,before 2025-03-31,,

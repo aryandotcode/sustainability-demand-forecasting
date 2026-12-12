@@ -1,0 +1,16 @@
+site_id,site_name,site_type,energy_gwh_current_year,share_of_total_energy_%,summer_uplift_%,yoy_growth_%,diwali_week_effect_%,holi_week_effect_%,diesel_weekly_cv,diesel_summer_uplift_%
+S01,Andheri East Office Park,office,4.47,2.5,15.9,3.0,-16.3,-7.5,0.95,69.5
+S02,Powai Tech Campus,office,7.67,4.3,15.5,4.7,-13.8,-5.0,0.89,36.8
+S03,BKC Corporate Tower,office,9.57,5.3,19.7,1.7,-16.3,-6.9,0.96,-27.9
+S04,Airoli Data Centre,data_center,32.43,18.1,6.8,6.7,0.5,3.1,0.98,191.8
+S05,Vashi Cold Storage,cold_storage,10.62,5.9,11.3,1.6,6.8,-1.7,0.61,40.2
+S06,Taloja Manufacturing Plant,factory,20.92,11.7,6.8,3.5,-32.4,-11.0,0.2,-4.0
+S07,Turbhe MIDC Factory,factory,14.96,8.4,5.2,-1.3,-31.8,-8.1,0.26,23.9
+S08,Bhiwandi Warehouse Hub,warehouse,6.38,3.6,10.2,16.9,-19.3,-5.1,0.13,3.8
+S09,Thane Pharma Unit,factory,14.63,8.2,8.9,2.3,-30.1,-9.6,0.18,-1.2
+S10,Kalyan Logistics Park,warehouse,6.22,3.5,8.8,3.7,-20.1,-8.2,0.19,9.5
+S11,Panvel Solar O&M Base,solar_om,1.34,0.7,14.4,0.1,-11.7,-2.3,0.15,7.8
+S12,Dahisar Retail Mall,mall,14.87,8.3,15.2,1.3,12.3,0.7,0.84,43.4
+S13,Chembur R&D Lab,lab,6.82,3.8,12.0,4.5,-21.8,-8.2,0.98,112.3
+S14,Malad Hospital Campus,hospital,17.53,9.8,9.8,2.3,3.7,2.0,0.67,36.6
+S15,Mulund Residential Township,residential,10.67,6.0,16.9,0.9,10.5,0.2,0.83,86.0

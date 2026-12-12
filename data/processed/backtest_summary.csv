@@ -1,0 +1,7 @@
+,value
+overall MAPE: seasonal naive,16.036563835570682
+overall MAPE: chosen models,12.088473820972924
+overall bias: chosen models,3.2207743516386027
+segments where chosen beats naive (%),91.66666666666666
+"segments where chosen beats naive, naive allowed as a choice (%)",91.66666666666666
+"overall MAPE, naive allowed as a choice",12.009935743255962

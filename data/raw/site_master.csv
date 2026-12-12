@@ -1,0 +1,16 @@
+site_id,site_name,area,site_type,floor_area_sqm,commissioned_year
+S01,Andheri East Office Park,Andheri East,office,18000,2012
+S02,Powai Tech Campus,Powai,office,30000,2015
+S03,BKC Corporate Tower,BKC,office,40000,2018
+S04,Airoli Data Centre,Airoli,data_center,22000,2019
+S05,Vashi Cold Storage,Vashi,cold_storage,15000,2010
+S06,Taloja Manufacturing Plant,Taloja,factory,60000,2008
+S07,Turbhe MIDC Factory,Turbhe,factory,45000,2005
+S08,Bhiwandi Warehouse Hub,Bhiwandi,warehouse,50000,2016
+S09,Thane Pharma Unit,Thane,factory,28000,2011
+S10,Kalyan Logistics Park,Kalyan,warehouse,42000,2017
+S11,Panvel Solar O&M Base,Panvel,solar_om,4000,2020
+S12,Dahisar Retail Mall,Dahisar,mall,55000,2014
+S13,Chembur R&D Lab,Chembur,lab,12000,2013
+S14,Malad Hospital Campus,Malad,hospital,35000,2009
+S15,Mulund Residential Township,Mulund,residential,70000,2016
